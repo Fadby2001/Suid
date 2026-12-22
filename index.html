@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Suid</title>
+<meta name="claude:search" content="Página del DJ Suid con enlaces a su música y redes, galería de fotos deslizable y contacto para fechas. Fondo oscuro con estética de archivo filtrado.">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--ink:#f2f2ee;--dim:#96968f;--line:#2c2c2a;--hi:#c8ff2e;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:0 20px 48px;text-align:center}
+header{position:relative;isolation:isolate;min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px}
+.eth{position:absolute;z-index:-1;inset:0 -20px;overflow:hidden;pointer-events:none;-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent);mask-image:radial-gradient(closest-side,#000 55%,transparent)}
+.eth i{position:absolute;inset:18%;border-radius:50%;background:#6b6b80;filter:url(#eth) blur(8px)}
+.eth::after{content:"";position:absolute;inset:0;opacity:.25;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.disco{width:150px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--bg) 0 5px,var(--hi) 6px 30px,transparent 31px),repeating-radial-gradient(circle,#222 0 2px,#000 3px 5px);border:1px solid var(--line);animation:g 6s linear infinite}
+@keyframes g{to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:reduce){.disco{animation:none}html{scroll-behavior:auto}}
+h1{font:400 clamp(72px,24vw,170px)/1 "Dela Gothic One",Impact,sans-serif;margin:0;text-shadow:4px 0 var(--hi),-4px 0 #ff2e88}
+h2{position:relative;isolation:isolate;font:400 28px "Dela Gothic One",Impact,sans-serif;margin:80px 0 24px;padding-top:64px}
+h2::before,h2::after{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:25%;transition:width 1.1s ease,opacity 1.1s ease;opacity:.3;pointer-events:none}
+h2::before{height:150px;z-index:-1;background:conic-gradient(at 50% 0,transparent 115deg,rgba(200,255,46,.55) 180deg,transparent 245deg);-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+h2::after{height:2px;background:var(--hi);box-shadow:0 0 18px 3px var(--hi)}
+h2.in::before{width:100%;opacity:1}
+h2.in::after{width:65%;opacity:1}
+a,button{color:inherit;font:600 16px "IBM Plex Sans",system-ui,sans-serif}
+.b{display:inline-block;padding:11px 22px;border:1px solid var(--ink);background:none;text-decoration:none;margin:4px;cursor:pointer}
+.b:hover,nav a:hover{background:var(--hi);border-color:var(--hi);color:#000}
+a:focus-visible,button:focus-visible{outline:2px solid var(--hi);outline-offset:3px}
+nav a{display:block;padding:15px;border-bottom:1px solid var(--line);text-decoration:none}
+nav a:first-child{border-top:1px solid var(--line)}
+#fotos{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory}
+figure{flex:0 0 min(78%,320px);aspect-ratio:4/5;margin:0;scroll-snap-align:center;border:1px solid var(--line);display:grid;place-items:center;color:var(--dim);background:repeating-linear-gradient(135deg,#000 0 12px,#111 12px 24px)}
+footer{color:var(--dim);margin-top:56px}
+.b,nav a{transition:background-color .35s,color .35s,border-color .35s,letter-spacing .35s}
+.b{border-radius:99px}
+nav a:hover{letter-spacing:.08em}
+#cur{position:fixed;left:0;top:0;width:28px;height:28px;margin:-14px;border-radius:50%;border:1.5px solid #fff;mix-blend-mode:difference;pointer-events:none;z-index:20;opacity:0;transition:width .25s,height .25s,margin .25s,background-color .25s,opacity .25s}
+#cur.on{width:56px;height:56px;margin:-28px;background:#fff}
+.cc,.cc *{cursor:none}
+</style>
+</head>
+<body>
+<div id="cur" aria-hidden="true"></div>
+<main>
+<header>
+<div class="eth" aria-hidden="true"><i></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="eth" x="-50%" y="-50%" width="200%" height="200%"><feTurbulence type="fractalNoise" baseFrequency=".008 .014" numOctaves="2" result="n"/><feColorMatrix id="hue" in="n" type="hueRotate" values="0" result="m"/><feDisplacementMap in="SourceGraphic" in2="m" scale="120" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<div class="disco" aria-hidden="true"></div>
+<h1>Suid</h1>
+<div><a class="b" href="#musica">Escuchar</a><a class="b" href="#fechas">Contratar</a></div>
+</header>
+
+<h2 id="musica">Música y redes</h2>
+<!-- Cambia cada # por el enlace real -->
+<nav>
+<a href="#">SoundCloud</a>
+<a href="#">Spotify</a>
+<a href="#">Apple Music</a>
+<a href="#">Instagram</a>
+<a href="#">Video</a>
+<a href="#">Resident Advisor</a>
+</nav>
+
+<h2>Fotos</h2>
+<div id="fotos">
+<figure>Foto 1</figure>
+<figure>Foto 2</figure>
+<figure>Foto 3</figure>
+</div>
+<p><button class="b" data-d="-1" aria-label="Foto anterior">←</button><button class="b" data-d="1" aria-label="Foto siguiente">→</button></p>
+
+<h2 id="fechas">Fechas</h2>
+<p>¿Quieres a Suid en tu evento?</p>
+<!-- Cambia # por el correo (mailto:) o Instagram -->
+<a class="b" href="#">Escribir para contratar</a>
+<footer>Suid, DJ</footer>
+</main>
+<script>
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{
+  const f=document.getElementById('fotos');
+  f.scrollBy({left:b.dataset.d*(f.querySelector('figure').offsetWidth+12),behavior:'smooth'});
+});
+if(matchMedia('(pointer:fine)').matches){
+  const c=document.getElementById('cur'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let x=0,y=0,cx=0,cy=0,seen=false;
+  document.documentElement.classList.add('cc');
+  addEventListener('pointermove',e=>{
+    x=e.clientX;y=e.clientY;
+    if(!seen){seen=true;cx=x;cy=y}
+    c.style.opacity=1;
+    c.classList.toggle('on',!!e.target.closest('a,button'));
+  });
+  document.documentElement.addEventListener('pointerleave',()=>c.style.opacity=0);
+  (function move(){
+    const k=calm?1:.18;
+    cx+=(x-cx)*k;cy+=(y-cy)*k;
+    c.style.transform=`translate(${cx}px,${cy}px)`;
+    requestAnimationFrame(move);
+  })();
+}
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('in',e.isIntersecting)),{threshold:.6});
+document.querySelectorAll('h2').forEach(h=>io.observe(h));
+if(!still){
+  const hue=document.getElementById('hue');
+  (function eth(t){
+    if(scrollY<innerHeight)hue.setAttribute('values',((t||0)/40)%360);
+    requestAnimationFrame(eth);
+  })();
+  let goal=0,pos=0,run=false;
+  const step=()=>{
+    if(!run)return;
+    pos+=(goal-pos)*.1;
+    if(Math.abs(goal-pos)<1){pos=goal;run=false}
+    scrollTo({top:pos,behavior:'instant'});
+    if(run)requestAnimationFrame(step);
+  };
+  addEventListener('wheel',e=>{
+    if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+    e.preventDefault();
+    if(!run)goal=pos=scrollY;
+    const max=document.documentElement.scrollHeight-innerHeight;
+    goal=Math.max(0,Math.min(max,goal+e.deltaY*(e.deltaMode?16:1)));
+    if(!run){run=true;requestAnimationFrame(step)}
+  },{passive:false});
+  ['pointerdown','keydown','touchstart'].forEach(n=>addEventListener(n,()=>run=false));
+}
+</script>
+</body>
+</html>
