@@ -6,7 +6,7 @@ if (window.Lenis && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
   });
 }
 // Put your links here
-const LINKS = { soundcloud: "", instagram: "" };
+const LINKS = { soundcloud: "https://soundcloud.com/suidd", instagram: "" };
 const VIDEOS = []; // YouTube IDs, e.g. "abc123"
 const $ = (i) => document.getElementById(i);
 document.querySelectorAll("[data-l]").forEach(
