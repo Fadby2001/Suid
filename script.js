@@ -20,7 +20,13 @@ if (VIDEOS.length)
   $("vl").innerHTML = VIDEOS.map(
     (v) => `<a class="b" target="_blank" href="https://youtu.be/${v}">Watch video</a>`,
   ).join("");
+function presskit(open) {
+  $("pkm").hidden = !open;
+  $("pk").setAttribute("aria-expanded", open);
+}
+$("pk").onclick = () => presskit($("pkm").hidden);
 function show() {
+  presskit(false);
   const v = ["videos", "photos"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "home";
   ["home", "videos", "photos"].forEach((i) => ($(i).hidden = i !== v));
   $("back").hidden = v === "home";
