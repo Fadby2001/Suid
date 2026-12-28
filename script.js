@@ -27,10 +27,9 @@ function presskit(open) {
 $("pk").onclick = () => presskit($("pkm").hidden);
 function show() {
   presskit(false);
-  const v = ["videos", "photos"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "home";
-  ["home", "videos", "photos"].forEach((i) => ($(i).hidden = i !== v));
+  const v = ["mixes", "videos", "photos"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "home";
+  ["home", "mixes", "videos", "photos"].forEach((i) => ($(i).hidden = i !== v));
   $("back").hidden = v === "home";
-  $("mixes").hidden = v !== "home";
   $("sub").textContent = v === "home" ? "" : v;
   scrollTo(0, 0);
 }
