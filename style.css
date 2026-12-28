@@ -93,6 +93,9 @@ iframe {
 #home .b:active {
   transform: translateX(10px) scale(0.93);
 }
+#pkm {
+  padding-left: 16px;
+}
 @media (prefers-reduced-motion: reduce) {
   #home .b {
     transition: none;
